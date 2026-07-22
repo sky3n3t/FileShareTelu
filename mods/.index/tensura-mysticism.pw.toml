@@ -1,0 +1,21 @@
+filename = 'mysticism-neoforge-2.1.2.jar'
+name = 'Tensura: Mysticism'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.1.2-neoforge'
+
+[download]
+hash = '22738c4dc55ee49dcfe57308a2eb60b21872e0cf8d66dcc9414fde757e95b2059220e8e682b833d2bbd2bcad451f8a7062927140052ee65b151207d1fe7d46e1'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/bjvFzLV3/versions/FuZwNIyc/mysticism-neoforge-2.1.2.jar'
+
+[update.modrinth]
+mod-id = 'bjvFzLV3'
+version = 'FuZwNIyc'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Br0kXPwc'
+type = 'REQUIRED'
